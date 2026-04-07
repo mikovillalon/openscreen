@@ -45,6 +45,12 @@ OpenScreen is 100% free for personal and commercial use. Use it, modify it, dist
 
 Download the latest installer for your platform from the [GitHub Releases](https://github.com/siddharthvaddem/openscreen/releases) page.
 
+#### Installing from source
+
+gitclone https://github.com/siddharthvaddem/openscreen
+cd openscreen
+npm install
+
 ### macOS
 
 If you encounter issues with macOS Gatekeeper blocking the app (since it does not come with a developer certificate), you can bypass this by running the following command in your terminal after installation:
